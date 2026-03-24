@@ -1,8 +1,13 @@
 // =====================================================
 // CONFIGURATION - Gets from config.js
 // =====================================================
-const DEFAULT_WISP = window.SITE_CONFIG?.defaultWisp ?? "wss://glseries.net/wisp/";
-const WISP_SERVERS = [{ name: "GLSeries", url: "wss://glseries.net/wisp/" }];
+const DEFAULT_WISP = "wss://wisp.mercurywork.shop/"; // Try this one first
+const WISP_SERVERS = [
+    { name: "Mercury", url: "wss://wisp.mercurywork.shop/" },
+    { name: "Anura", url: "wss://anura.pro/wisp/" },
+    { name: "Shadow", url: "wss://shadow.letsendobesity.org/wisp/" }
+];
+
 
 // Initialize default proxy server if not set
 if (!localStorage.getItem("proxServer")) {
